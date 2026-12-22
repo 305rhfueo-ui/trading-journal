@@ -56,5 +56,20 @@
   "fees": 0,
   "tag": "breakout",
   "memo": "breakout 전략에 따라 매수\n2026-11-02 229.18에 전량 매도"
+ },
+ {
+  "id": 1797982373353,
+  "ticker": "TLN",
+  "side": "long",
+  "qty": 16,
+  "entryDate": "2026-12-21",
+  "entryPrice": 414.41,
+  "exitDate": null,
+  "exitPrice": null,
+  "target": null,
+  "stop": null,
+  "fees": 0,
+  "tag": "breakout",
+  "memo": "브레이크아웃팀2 촉매 돌파(S1, 2026-12-18 돌파) 신호로 매수"
  }
 ]
